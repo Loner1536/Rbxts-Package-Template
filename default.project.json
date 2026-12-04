@@ -1,6 +1,6 @@
 {
-	"name": "forge-app",
-	"tree": {
-		"$path": "out/"
-	}
+  "name": "package-starter",
+  "tree": {
+    "$path": "out/"
+  }
 }

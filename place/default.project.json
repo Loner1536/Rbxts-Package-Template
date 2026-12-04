@@ -1,0 +1,47 @@
+{
+  "name": "package-starter Test Place",
+  "emitLegacyScripts": false,
+  "globIgnorePaths": [
+    "node_modules/@rbxts/package-starter"
+  ],
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "TS": {
+        "$path": "out/src/server"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "TSShared": {
+        "$path": "out/src/shared"
+      },
+      "rbxts_include": {
+        "$path": "out/include",
+        "node_modules": {
+          "$className": "Folder",
+          "@rbxts": {
+            "$path": "node_modules/@rbxts",
+            "package-starter": {
+              "$path": "../out"
+            }
+          }
+        }
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "stories": {
+        "$path": "out/src/stories"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "PackageTest": {
+          "$path": "out/src/client"
+        }
+      }
+    }
+  }
+}
